@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+myenv/
+venv/
+.env
+*.db
+
+# React
+frontend/node_modules/
+frontend/build/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
